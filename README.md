@@ -20,12 +20,14 @@ A simple REST API for event management built with Go, using Gin framework, SQLit
 ## Installation and Setup
 
 1. Clone the repository:
+
    ```
-   git clone <repository-url>
-   cd rest-api
+   git clone https://github.com/sai2001/go-rest-api.git
+   cd go-rest-api
    ```
 
 2. Install dependencies:
+
    ```
    go mod tidy
    ```
@@ -40,10 +42,12 @@ The server will start on `http://localhost:8080`.
 ## API Endpoints
 
 ### Authentication
+
 - `POST /signup` - Register a new user
 - `POST /login` - Login and receive JWT token
 
 ### Events (Require Authentication)
+
 - `GET /events` - Get all events
 - `GET /events/:id` - Get a specific event by ID
 - `POST /events` - Create a new event
